@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Agrinho <span>2026</span></div>
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#artigos">Artigos</a>
+                <a href="#curiosidades">Inovação</a>
+                <a href="#jogo">Jogo da Memória</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio perfeito entre a produtividade no campo e a preservação do meio ambiente.</p>
+            <a href="#jogo" class="btn">Jogar Agora</a>
+        </div>
+    </section>
+
+    <section id="artigos" class="container section">
+        <h2>Estudos e Artigos Científicos</h2>
+        <p class="subtitle">A ciência comprovando a força da sustentabilidade no campo.</p>
+        
+        <div class="grid-cards">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad451?auto=format&fit=crop&q=80&w=600" alt="Tecnologia no campo">
+                <div class="card-body">
+                    <h3>Rotação de Culturas e o Solo</h3>
+                    <p>Estudos mostram que a rotação de culturas aumenta a biodiversidade do solo, reduz pragas e otimiza a absorção de nutrientes, diminuindo a necessidade de fertilizantes químicos.</p>
+                    <span class="tag">Estudo Embrapa</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1516253593875-bd7ba052fbc5?auto=format&fit=crop&q=80&w=600" alt="Crédito de carbono">
+                <div class="card-body">
+                    <h3>Crédito de Carbono no Agro</h3>
+                    <p>Pesquisas recentes indicam que o plantio direto e a integração lavoura-pecuária-floresta (ILPF) são capazes de sequestrar mais carbono do que emitem, gerando créditos verdes.</p>
+                    <span class="tag">Revista Science Agro</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="curiosidades" class="bg-light section">
+        <div class="container">
+            <h2>Inovação e Curiosidades</h2>
+            <div class="grid-curiosidades">
+                <div class="curiosidade-item">
+                    <h3>Drones Guardiões</h3>
+                    <p>Você sabia? Drones com câmeras térmicas conseguem identificar com precisão quais plantas precisam de água ou estão doentes, evitando o desperdício de recursos em plantações inteiras.</p>
+                </div>
+                <div class="curiosidade-item">
+                    <h3>Tratores Autônomos</h3>
+                    <p>Guiados por GPS de alta precisão, tratores modernos rodam sozinhos e calculam a rota perfeita para compactar o mínimo de solo possível, preservando a estrutura da terra.</p>
+                </div>
+                <div class="curiosidade-item">
+                    <h3>Bioinsumos</h3>
+                    <p>O uso de bactérias e fungos do bem para proteger as plantas cresceu mais de 40% nos últimos anos, substituindo defensivos químicos por soluções 100% biológicas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="jogo" class="container section">
+        <h2>Jogo da Memória Sustentável</h2>
+        <p class="subtitle">Encontre os pares e descubra os pilares do Agro Sustentável!</p>
+        
+        <div class="game-stats">
+            <p>Tentativas: <span id="tentativas">0</span></p>
+            <button id="reset-btn" class="btn-small">Reiniciar Jogo</button>
+        </div>
+
+        <div class="memory-game" id="memory-game">
+            </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Concurso Agrinho. Orgulho em cultivar o futuro.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
